@@ -1,0 +1,331 @@
+
+
+html {
+
+  background: radial-gradient(#b79cb1 , #373234);
+
+}
+
+body {
+
+  text-align: center;
+}
+
+.mea-culpa-regular {
+  font-family: "Mea Culpa", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.crafty-girls-regular {
+  font-family: "Crafty Girls", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.navigation {
+
+  padding: 10px 5px;
+  position: fixed;
+  text-align: center;
+  top: 5px;
+  left: 0;
+  right:0;
+
+  /* From https://css.glass */
+  background: rgba(118, 100, 100, 0.47);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5.8px);
+  -webkit-backdrop-filter: blur(5.8px);
+  border: 1px solid rgba(118, 100, 100, 1);
+
+
+}
+
+.réseaux {
+
+  padding: 10px 5px;
+  position: center;
+  text-align: center;
+  top: 0;
+  bottom : 5px;
+  left: 0;
+  right:0;
+
+  /* From https://css.glass */
+  background: rgba(118, 100, 100, 0.47);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5.8px);
+  -webkit-backdrop-filter: blur(5.8px);
+  border: 1px solid rgba(118, 100, 100, 1);
+
+}
+
+.réseaux a {
+  color: #dac1d5;
+}
+
+.réseaux a:visited {
+  color: #393237;
+}
+
+.réseaux a:hover {
+  color: #b79cb1;
+}
+
+
+.banniere {
+  position: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  object-fit: cover;
+   -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+          mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+
+}
+
+.banniere_down {
+  position: center;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+  height: auto;
+  
+
+}
+
+
+.liens {
+
+  display: inline-block;
+  text-decoration: none;
+  padding: 40px 20px;
+  font-family:  "Crafty Girls";
+  color: #5c4964;
+  font-size: 30px;
+  background-color: #e5c2f8;
+  border-radius: 100px;
+  transition: background-color 0.3s ease;
+  text-align: center;
+
+}
+
+.icon {
+  width: 5%;
+  object-position: center;
+  margin: auto;
+}
+
+
+.logo {
+  
+  padding-right: 50%;
+  width: 15%;
+  object-position: left;
+  margin: auto;
+}
+
+
+.noir {
+  
+  position: center;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: auto;
+  backdrop-filter: blur(20px);
+  --h: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+  --v: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+  -webkit-mask-image: var(--h), var(--v);
+          mask-image: var(--h), var(--v);
+  -webkit-mask-composite: source-in;
+          mask-composite: intersect;
+}
+
+
+}
+
+
+.liens {
+
+  display: inline-block;
+  text-decoration: none;
+  padding: 40px 20px;
+  font-family:  "Crafty Girls";
+  color: #5c4964;
+  font-size: 30px;
+  background-color: #e5c2f8;
+  border-radius: 100px;
+  transition: background-color 0.3s ease;
+  text-align: center;
+
+}
+
+.icon {
+  width: 5%;
+  object-position: center;
+  margin: auto;
+}
+
+
+.logo {
+  
+  padding-right: 50%;
+  width: 15%;
+  object-position: left;
+  margin: auto;
+}
+
+.deco {
+
+  width: 300px;
+  margin: auto;
+}
+
+h6#name {
+
+  padding-top: 5%;
+  text-align: center;
+  color: #766673;
+  margin: auto;
+  font-size: 20px;
+}
+h1#accueil {
+
+  padding-bottom: 50px;
+  text-align: center;
+  font-family:  "Mea Culpa";
+  color: #52474f;
+  margin: auto;
+  font-size: 100px;
+
+}
+
+p#Description_Accueil {
+
+  padding-inline: 80px;
+  text-align: left;
+  font-family:  "Crafty Girls";
+  color: #0b0b0b;
+  margin: auto;
+  font-size: 20px;
+
+}
+
+
+h1#accueil_oc {
+
+  padding-bottom: 50px;
+  text-align: center;
+  font-family:  "Mea Culpa";
+  color: #52474f;
+  margin: auto;
+  font-size: 100px;
+
+}
+
+p#Description_oc {
+
+  text-align: center;
+  font-family:  "Crafty Girls";
+  color: #0b0b0b;
+  margin: auto;
+  font-size: 20px;
+}
+
+
+h1#accueil_port {
+
+  padding-bottom: 50px;
+  text-align: center;
+  font-family:  "Mea Culpa";
+  color: #52474f;
+  margin: auto;
+  font-size: 100px;
+
+}
+
+p#Description_port {
+
+  text-align: center;
+  font-family:  "Crafty Girls";
+  color: #0b0b0b;
+  margin: auto;
+  font-size: 20px;
+}
+
+h1#accueil_com {
+
+  padding-bottom: 50px;
+  text-align: center;
+  font-family:  "Mea Culpa";
+  color: #52474f;
+  margin: auto;
+  font-size: 100px;
+
+}
+
+p#Description_com {
+
+  padding-inline: 80px;
+  text-align: left;
+  font-family:  "Crafty Girls";
+  color: #0b0b0b;
+  margin: auto;
+  margin-bottom: 5%;
+  font-size: 20px;
+
+}
+
+p#liens {
+
+  padding-bottom: 5px;
+  text-align: center;
+  font-family:  "Crafty Girls";
+  color: #5c4964;
+  margin: auto;
+  font-size: 30px;
+}
+
+p#Description_about {
+  padding-inline: 80px;
+  text-align: left;
+  font-family:  "Crafty Girls";
+  color: #0b0b0b;
+  margin: auto;
+  font-size: 20px;
+}
+
+p#Description_about2 {
+  padding-inline: 250px;
+  text-align: right;
+  font-family:  "Mea Culpa";
+  color: #0b0b0b;
+  margin: auto;
+  margin-bottom: 10%;
+  font-size: 50px;
+}
+
+
+h1#accueil_about {
+
+  padding-bottom: 50px;
+  text-align: center;
+  font-family:  "Mea Culpa";
+  color: #52474f;
+  margin: auto;
+  font-size: 100px;
+
+}
+
+footer {
+  color: #393237;
+  margin: auto;
+}
