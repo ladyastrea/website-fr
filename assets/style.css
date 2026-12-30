@@ -189,6 +189,16 @@ body {
   margin: auto;
 }
 
+video {
+    width: 75%;
+    max-width: 1920px;
+    height: auto;
+    display: block;
+    margin: auto;
+    border-radius: 12px;
+    object-fit: contain;
+}
+
 h6#name {
 
   padding-top: 5%;
