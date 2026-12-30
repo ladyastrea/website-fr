@@ -220,6 +220,30 @@ p#Description_Accueil {
 }
 
 
+h3#annonce {
+
+  padding-bottom: 20px;
+  text-align: center;
+  font-family:  "Mea Culpa";
+  color: #52474f;
+  margin: auto;
+  font-size: 50px;
+
+}
+
+p#Description_Annonce {
+
+  padding-inline: 80px;
+  padding-bottom: 20px;
+  text-align: center;
+  font-family:  "Crafty Girls";
+  color: #0b0b0b;
+  margin: auto;
+  font-size: 20px;
+
+}
+
+
 h1#accueil_oc {
 
   padding-bottom: 50px;
