@@ -1,0 +1,7 @@
+pour publier le site copier coller ces commandes :
+
+make
+git add .
+git commit -m "Mise à jour du site"
+git push origin main
+git subtree push --prefix=public origin public
